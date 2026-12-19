@@ -1,4 +1,3 @@
-
 # PixiJS Fundamentals
 
 Hello fellow developers and learners,
@@ -9,8 +8,12 @@ This 40-page handbook covers the core concepts and features of PixiJS v8, with p
 
 ## Repository Content
 
-- A complete PDF handbook containing all chapters and a table of contents.
-- The PDF is printer-friendly and can be printed for those who prefer reading and studying on paper.
+The repository includes:
+
+- **Individual PDF files** for each handbook section, allowing readers to study specific topics separately.
+- **Complete Handbook PDF** containing all chapters in one document, with a table of contents for easy navigation.
+
+The complete PDF is printer-friendly and can also be printed for those who prefer reading and studying on paper.
 
 ## What You'll Learn
 
@@ -23,10 +26,10 @@ This 40-page handbook covers the core concepts and features of PixiJS v8, with p
 
 ## Who Is This For?
 
-- Beginners — learning PixiJS fundamentals.
-- Frontend developers — interested in interactive 2D applications.
-- Game developers — looking to strengthen their PixiJS knowledge.
-- Interview candidates — preparing for technical interviews.
+- Beginners - learning PixiJS fundamentals.
+- Frontend developers - interested in interactive 2D applications.
+- Game developers - looking to strengthen their PixiJS knowledge.
+- Interview candidates - preparing for technical interviews.
 
 ## More Learning Resources
 
